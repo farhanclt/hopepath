@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Explainer — Clearwater Cancer Research</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Desktop Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-6 py-4 md:py-0 md:h-20 flex flex-wrap items-center justify-between gap-4 md:gap-8">
+        <a href="../home-desktop/HomeDesktop.html" class="flex items-center gap-3 text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-secondary-container text-light-on-secondary-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">eco</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-primary whitespace-nowrap" data-design-text-token="title-lg">Clearwater Research</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="../home-desktop/HomeDesktop.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../cancer-type-desktop/CancerTypeArticleDesktop.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap transition-colors duration-state-change" data-design-text-token="label-lg">Cancer Types</a>
+          <a href="../research-explainer-desktop/ResearchExplainerDesktop.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1 whitespace-nowrap" data-design-text-token="label-lg">Research Explainers</a>
+          <a href="../clinical-trial-finder-desktop/ClinicalTrialFinderDesktop.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap transition-colors duration-state-change" data-design-text-token="label-lg">Clinical Trials</a>
+        </nav>
+
+        <a
+          href="../clinical-trial-finder-desktop/ClinicalTrialFinderDesktop.html"
+          data-component-id="button-primary"
+          data-component-type="button"
+          data-component-variant="primary"
+          class="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change whitespace-nowrap"
+        >
+          <span data-design-text-token="label-lg">Find a trial</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Explainer Hero -->
+      <section class="bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col gap-6">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Research Explainer • Cellular Immunology</span>
+
+            <!-- Interactive Reading Level Toggle -->
+            <div class="inline-flex items-center gap-2 p-1 rounded-full bg-light-surface-container border border-light-outline-variant" role="tablist" aria-label="Reading depth">
+              <button type="button" id="tab-plain" role="tab" aria-selected="true" class="px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Patients &amp; Families</span>
+              </button>
+              <button type="button" id="tab-student" role="tab" aria-selected="false" class="px-4 py-1.5 rounded-full text-light-on-surface-variant hover:text-light-primary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Students &amp; Educators</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-center pt-2">
+            <div class="md:col-span-6 flex flex-col gap-4">
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance" data-design-text-token="display-lg">
+                How immunotherapy teaches T-cells to recognize cancer
+              </h1>
+              <p id="explainer-intro-plain" class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Our immune system naturally patrols the body for abnormal cells. Immunotherapy helps remove the "brakes" that some tumors use to stay hidden, allowing immune cells to respond clearly.
+              </p>
+              <p id="explainer-intro-student" hidden class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Immune checkpoint inhibitors block inhibitory receptor-ligand pairs (such as PD-1/PD-L1 and CTLA-4) on T-lymphocytes, restoring cytotoxic T-cell activation against tumor-associated antigens.
+              </p>
+            </div>
+            <div class="md:col-span-6">
+              <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+                <img src="../../images/explainer_immunotherapy.jpg" alt="Clean scientific diagram of immune cells and cellular pathways in deep blue, teal, and warm amber" class="w-full h-72 object-cover">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step-by-Step Mechanism Cards -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-6 py-section">
+          <div class="flex flex-col gap-2 mb-10 max-w-2xl">
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Three steps in the immune response</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Follow how researchers design therapies to support each stage of recognition.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-7 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-4">
+              <span class="inline-flex self-start items-center px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">Step 1 • Recognition</span>
+              <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Spotting surface markers</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Immune cells scan proteins on the surface of cells. Abnormal proteins act as signals that distinguish tumor cells from healthy neighbors.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-7 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-4">
+              <span class="inline-flex self-start items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Step 2 • Releasing the brake</span>
+              <h3 class="font-headline text-headline-sm text-light-secondary" data-design-text-token="headline-sm">Blocking checkpoint signals</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Some tumors display "stop" signals to quiet nearby T-cells. Checkpoint inhibitors gently block that signal so T-cells stay active.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-7 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-4">
+              <span class="inline-flex self-start items-center px-3 py-1 rounded-full bg-accent-soft text-on-accent-soft font-label text-label-md" data-design-text-token="label-md">Step 3 • Long-term memory</span>
+              <h3 class="font-headline text-headline-sm text-light-tertiary" data-design-text-token="headline-sm">Building immune memory</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Activated memory T-cells can continue monitoring for the same markers over time, which is why researchers study durable responses.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Key Terms Glossary Accordion -->
+      <section class="bg-light-surface">
+        <div class="max-w-4xl mx-auto px-6 py-section flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Key terms in plain language</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Helpful definitions for patients reading lab notes and students reviewing immunology.
+            </p>
+          </div>
+
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col divide-y divide-light-outline-variant rounded-md border border-light-outline-variant bg-light-surface">
+            <details class="group" open>
+              <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-title text-title-md text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="title-md">T-cell (T-lymphocyte)</span>
+                <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-5 pb-5 pt-1">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">
+                  A type of white blood cell that coordinates immune responses and directly clears infected or abnormal cells.
+                </p>
+              </div>
+            </details>
+            <details class="group">
+              <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-title text-title-md text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="title-md">Checkpoint inhibitor</span>
+                <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-5 pb-5 pt-1">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  A targeted antibody medicine that prevents tumor proteins from switching off nearby immune cells.
+                </p>
+              </div>
+            </details>
+            <details class="group">
+              <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-title text-title-md text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="title-md">CAR-T cell therapy</span>
+                <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-5 pb-5 pt-1">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  An approach where a patient's own T-cells are gently collected, equipped in a lab with a receptor that recognizes a specific tumor marker, and returned to the body.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-2.5">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-light-secondary-container text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+            </span>
+            <span class="font-headline text-title-lg text-light-primary" data-design-text-token="title-lg">Clearwater Research</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant max-w-sm text-pretty" data-design-text-token="body-sm">
+            Calm, evidence-based cancer research education for patients, families, and students. Information here supports—and never replaces—conversations with your care team.
+          </p>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-2.5">
+          <h4 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Explore</h4>
+          <a href="../home-desktop/HomeDesktop.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Home</a>
+          <a href="../cancer-type-desktop/CancerTypeArticleDesktop.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Cancer Type Guides</a>
+          <a href="../research-explainer-desktop/ResearchExplainerDesktop.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Research Explainers</a>
+          <a href="../clinical-trial-finder-desktop/ClinicalTrialFinderDesktop.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Clinical Trial Finder</a>
+        </div>
+
+        <div class="col-span-4 flex flex-col gap-2.5">
+          <h4 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Editorial Standards</h4>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Written in plain language and reviewed for scientific clarity. No speculative projections or unverified statistics.
+          </p>
+        </div>
+      </div>
+      <div class="border-t border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between text-light-on-surface-variant">
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Clearwater Cancer Research Initiative</span>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Educational Resource</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var tabPlain = document.getElementById('tab-plain');
+      var tabStudent = document.getElementById('tab-student');
+      var introPlain = document.getElementById('explainer-intro-plain');
+      var introStudent = document.getElementById('explainer-intro-student');
+
+      function setMode(mode) {
+        var isPlain = mode === 'plain';
+        tabPlain.setAttribute('aria-selected', String(isPlain));
+        tabStudent.setAttribute('aria-selected', String(!isPlain));
+        if (isPlain) {
+          tabPlain.className = 'px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change';
+          tabStudent.className = 'px-4 py-1.5 rounded-full text-light-on-surface-variant hover:text-light-primary font-label text-label-md transition-colors duration-state-change';
+          introPlain.hidden = false;
+          introStudent.hidden = true;
+        } else {
+          tabStudent.className = 'px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change';
+          tabPlain.className = 'px-4 py-1.5 rounded-full text-light-on-surface-variant hover:text-light-primary font-label text-label-md transition-colors duration-state-change';
+          introPlain.hidden = true;
+          introStudent.hidden = false;
+        }
+      }
+
+      tabPlain.addEventListener('click', function () { setMode('plain'); });
+      tabStudent.addEventListener('click', function () { setMode('student'); });
+    })();
+  </script>
+</body>
+</html>

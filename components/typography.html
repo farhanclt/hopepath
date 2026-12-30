@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typography — Clearwater Cancer Research</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body p-8 max-w-5xl mx-auto">
+
+  <header class="mb-12">
+    <h1 class="font-headline text-headline-lg text-light-primary mb-2">Typography</h1>
+    <p class="text-body-md text-light-on-surface-variant">
+      Editorial hierarchy pairing Source Serif 4 for calm, trustworthy headings with Inter for accessible long-form reading and UI controls.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2">display</h2>
+    <p class="text-body-sm text-light-on-surface-variant mb-6">
+      Used for hero titles on desktop (`display-lg`) and mobile (`display-lg-mobile`).
+    </p>
+    <div class="flex flex-col gap-4">
+      <!-- COMPONENT: typography-display -->
+      <h1
+        data-component-id="typography-display"
+        data-component-type="typography"
+        data-component-variant="display"
+        data-design-text-token="display-lg"
+        class="font-display text-display-lg text-light-primary text-balance"
+      >Understanding cancer research, clearly and with hope</h1>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2">body</h2>
+    <p class="text-body-sm text-light-on-surface-variant mb-6">
+      Used for article prose, explainer paragraphs, and patient-facing summaries.
+    </p>
+    <div class="flex flex-col gap-4 max-w-prose">
+      <!-- COMPONENT: typography-body -->
+      <p
+        data-component-id="typography-body"
+        data-component-type="typography"
+        data-component-variant="body"
+        data-design-text-token="body-md"
+        class="font-body text-body-md text-light-on-surface text-pretty"
+      >Every clinical breakthrough begins with careful laboratory questions and patient-centered trials. Here you can explore how treatments work, what new research means, and how studies are structured.</p>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2">label</h2>
+    <p class="text-body-sm text-light-on-surface-variant mb-6">
+      Used for category eyebrows, metadata badges, and form field labels.
+    </p>
+    <div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: typography-label -->
+      <span
+        data-component-id="typography-label"
+        data-component-type="typography"
+        data-component-variant="label"
+        data-design-text-token="label-md"
+        class="font-label text-label-md text-light-secondary"
+      >Patient &amp; Family Guide</span>
+    </div>
+  </section>
+
+</body>
+</html>

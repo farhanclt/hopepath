@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accordion — Clearwater Cancer Research</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body p-8 max-w-5xl mx-auto">
+
+  <header class="mb-12">
+    <h1 class="font-headline text-headline-lg text-light-primary mb-2">Accordion</h1>
+    <p class="text-body-md text-light-on-surface-variant">
+      Progressive disclosure panels for clinical trial eligibility criteria, glossary definitions, and questions for your doctor.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2">single</h2>
+    <p class="text-body-sm text-light-on-surface-variant mb-6">
+      Standalone collapsible section for optional deep-dive science notes.
+    </p>
+    <div class="max-w-2xl">
+      <!-- COMPONENT: accordion-single -->
+      <details
+        data-component-id="accordion-single"
+        data-component-type="accordion"
+        data-component-variant="single"
+        class="group rounded-md border border-light-outline-variant bg-light-surface"
+      >
+        <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-title text-title-md text-light-on-surface hover:bg-light-surface-container-low rounded-md transition-colors duration-state-change">
+          <span data-design-text-token="title-md">What does "biomarker testing" mean?</span>
+          <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+        </summary>
+        <div class="px-5 pb-5 pt-1 border-t border-light-outline-variant">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Biomarker testing looks at specific genes, proteins, or other molecules in a tissue or blood sample to help care teams choose the most relevant treatment options.
+          </p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2">group</h2>
+    <p class="text-body-sm text-light-on-surface-variant mb-6">
+      Stacked group of collapsible sections for FAQs and patient checklists.
+    </p>
+    <div class="max-w-2xl">
+      <!-- COMPONENT: accordion-group -->
+      <div
+        data-component-id="accordion-group"
+        data-component-type="accordion"
+        data-component-variant="group"
+        class="flex flex-col divide-y divide-light-outline-variant rounded-md border border-light-outline-variant bg-light-surface"
+      >
+        <details class="group">
+          <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-title text-title-md text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="title-md">How are clinical trial phases structured?</span>
+            <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="px-5 pb-5 pt-1">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Early-phase studies focus on safety and dosing, while later-phase studies compare a new approach against standard care across larger groups of participants.
+            </p>
+          </div>
+        </details>
+        <details class="group">
+          <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-title text-title-md text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="title-md">Can I leave a clinical trial at any time?</span>
+            <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="px-5 pb-5 pt-1">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Yes. Participation is always voluntary, and you can step away at any point while continuing to receive standard medical care.
+            </p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

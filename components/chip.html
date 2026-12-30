@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chip — Clearwater Cancer Research</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body p-8 max-w-5xl mx-auto">
+
+  <header class="mb-12">
+    <h1 class="font-headline text-headline-lg text-light-primary mb-2">Chip</h1>
+    <p class="text-body-md text-light-on-surface-variant">
+      Compact filter pills and topic tags for narrowing clinical trials and navigating article categories.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2">filter &amp; action</h2>
+    <p class="text-body-sm text-light-on-surface-variant mb-6">
+      Used in the Clinical Trial Finder and article hubs to toggle phases, audiences, or cancer types.
+    </p>
+    <div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: chip-action -->
+      <button
+        data-component-id="chip-action"
+        data-component-type="chip"
+        data-component-variant="action"
+        type="button"
+        class="inline-flex items-center px-4 py-1.5 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change"
+      >
+        <span data-design-text-token="label-md">Phase II</span>
+      </button>
+
+      <!-- COMPONENT: chip-filter-selected -->
+      <button
+        data-component-id="chip-filter-selected"
+        data-component-type="chip"
+        data-component-variant="filter"
+        aria-pressed="true"
+        type="button"
+        class="inline-flex items-center px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change"
+      >
+        <span data-design-text-token="label-md">Recruiting now</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2">input</h2>
+    <p class="text-body-sm text-light-on-surface-variant mb-6">
+      Dismissible filter token representing an active search constraint.
+    </p>
+    <div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: chip-input -->
+      <span
+        data-component-id="chip-input"
+        data-component-type="chip"
+        data-component-variant="input"
+        class="inline-flex items-center gap-2 pl-3 pr-2 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md"
+      >
+        <span data-design-text-token="label-md">Immunotherapy</span>
+        <button type="button" aria-label="Remove Immunotherapy filter" class="inline-flex items-center justify-center w-5 h-5 rounded-full hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-label-md" aria-hidden="true">close</span>
+        </button>
+      </span>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2">with-icon</h2>
+    <p class="text-body-sm text-light-on-surface-variant mb-6">
+      Audience or topic chip with a leading icon for quick visual scanning.
+    </p>
+    <div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: chip-with-icon -->
+      <button
+        data-component-id="chip-with-icon"
+        data-component-type="chip"
+        data-component-variant="with-icon"
+        type="button"
+        class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-accent-soft text-on-accent-soft font-label text-label-md hover:opacity-90 transition-opacity duration-state-change"
+      >
+        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">auto_stories</span>
+        <span data-design-text-token="label-md">For students</span>
+      </button>
+    </div>
+  </section>
+
+</body>
+</html>

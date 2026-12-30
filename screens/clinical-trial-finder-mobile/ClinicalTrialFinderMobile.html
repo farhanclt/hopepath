@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinical Trial Finder — Clearwater Cancer Research</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Mobile Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="px-5 h-16 flex items-center justify-between gap-4">
+        <a href="../home-mobile/HomeMobile.html" class="flex items-center gap-2.5 text-light-primary">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-light-secondary-container text-light-on-secondary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+          </span>
+          <span class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Clearwater Research</span>
+        </a>
+
+        <button
+          id="mobile-menu-toggle"
+          data-component-id="button-icon"
+          data-component-type="button"
+          data-component-variant="icon"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Open navigation menu"
+          class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change"
+        >
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Mobile navigation" hidden class="px-5 pb-5 pt-2 border-t border-light-outline-variant bg-light-surface flex flex-col gap-2">
+        <a href="../home-mobile/HomeMobile.html" class="px-3 py-2.5 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg" data-design-text-token="label-lg">Home</a>
+        <a href="../cancer-type-mobile/CancerTypeArticleMobile.html" class="px-3 py-2.5 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg" data-design-text-token="label-lg">Cancer Types</a>
+        <a href="../research-explainer-mobile/ResearchExplainerMobile.html" class="px-3 py-2.5 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg" data-design-text-token="label-lg">Research Explainers</a>
+        <a href="../clinical-trial-finder-mobile/ClinicalTrialFinderMobile.html" aria-current="page" class="px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-lg" data-design-text-token="label-lg">Clinical Trials</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Intro + Search Controls -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant px-5 py-8 flex flex-col gap-5">
+        <span class="inline-flex self-start items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Clinical Trial Finder</span>
+        <h1 class="font-display text-display-lg-mobile text-light-primary text-balance" data-design-text-token="display-lg-mobile">Find open research studies</h1>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+          Search active studies by diagnosis, phase, or city to discuss with your care team.
+        </p>
+
+        <div class="p-4 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Cancer type or keyword</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-outline text-title-md pointer-events-none">search</span>
+              <input
+                id="trial-search"
+                type="search"
+                placeholder="Breast, Lung, Immunotherapy..."
+                class="w-full pl-10 pr-4 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface placeholder:text-light-outline font-body text-body-md focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus:outline-none"
+              >
+            </div>
+          </label>
+
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter by study phase">
+            <button type="button" data-phase="all" aria-pressed="true" class="phase-chip inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">
+              <span data-design-text-token="label-md">All phases</span>
+            </button>
+            <button type="button" data-phase="Phase I" aria-pressed="false" class="phase-chip inline-flex items-center px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">Phase I</span>
+            </button>
+            <button type="button" data-phase="Phase II" aria-pressed="false" class="phase-chip inline-flex items-center px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">Phase II</span>
+            </button>
+            <button type="button" data-phase="Phase III" aria-pressed="false" class="phase-chip inline-flex items-center px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">Phase III</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <section class="bg-light-surface px-5 py-section-sm flex flex-col gap-5">
+        <h2 id="results-count" class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Showing 4 recruiting studies</h2>
+
+        <div class="flex flex-col gap-4">
+          <article class="trial-card flex flex-col gap-4 p-5 rounded-lg bg-light-surface border border-light-outline-variant" data-phase="Phase II" data-keywords="breast hormone receptor targeted endocrine">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Recruiting • Phase II</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">NCT05810422</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Targeted Endocrine Combination in Early-Stage Breast Cancer</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Evaluates pairing a selective estrogen receptor modulator with cell-cycle support after surgery.
+            </p>
+            <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Boston, MA</span>
+              <button type="button" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+                <span data-design-text-token="label-md">Review eligibility</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="trial-card flex flex-col gap-4 p-5 rounded-lg bg-light-surface border border-light-outline-variant" data-phase="Phase III" data-keywords="lung immunotherapy checkpoint non-small cell">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Recruiting • Phase III</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">NCT05922184</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Pre-Surgical Immunotherapy for Non-Small Cell Lung Cancer</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Compares standard care alone versus standard care plus checkpoint immunotherapy prior to surgery.
+            </p>
+            <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Seattle, WA</span>
+              <button type="button" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+                <span data-design-text-token="label-md">Review eligibility</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="trial-card flex flex-col gap-4 p-5 rounded-lg bg-light-surface border border-light-outline-variant" data-phase="Phase I" data-keywords="lymphoma blood car-t cellular immunotherapy">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-accent-soft text-on-accent-soft font-label text-label-md" data-design-text-token="label-md">Recruiting • Phase I</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">NCT06014790</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Dual-Targeted Cellular Therapy for B-Cell Lymphoma</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Early-phase study evaluating safety and dosing of engineered T-cells recognizing two B-cell markers.
+            </p>
+            <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Chicago, IL</span>
+              <button type="button" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+                <span data-design-text-token="label-md">Review eligibility</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="trial-card flex flex-col gap-4 p-5 rounded-lg bg-light-surface border border-light-outline-variant" data-phase="Phase II" data-keywords="colorectal biomarker liquid biopsy screening">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Recruiting • Phase II</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">NCT05788310</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Circulating DNA Monitoring for Post-Treatment Follow-Up</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Studies how blood-based biomarker monitoring helps tailor follow-up schedules after colorectal surgery.
+            </p>
+            <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Denver, CO</span>
+              <button type="button" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+                <span data-design-text-token="label-md">Review eligibility</span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div id="no-results" hidden class="p-6 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-center flex flex-col items-center gap-2">
+          <span class="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">search_off</span>
+          <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">No studies match those filters</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Try clearing your keyword or selecting "All phases".</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Mobile Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant px-5 py-8 flex flex-col gap-4">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-secondary-container text-light-on-secondary-container">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">eco</span>
+        </span>
+        <span class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Clearwater Research</span>
+      </div>
+      <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+        Calm, evidence-based cancer research education. Information here supports—and never replaces—conversations with your care team.
+      </p>
+      <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between text-light-on-surface-variant">
+        <span class="font-body text-body-sm" data-design-text-token="body-sm">Educational Resource</span>
+        <span class="font-body text-body-sm" data-design-text-token="body-sm">No unverified stats</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      btn.addEventListener('click', function () {
+        var open = drawer.hidden;
+        drawer.hidden = !open;
+        btn.setAttribute('aria-expanded', String(open));
+      });
+
+      var searchInput = document.getElementById('trial-search');
+      var phaseChips = document.querySelectorAll('.phase-chip');
+      var cards = document.querySelectorAll('.trial-card');
+      var countEl = document.getElementById('results-count');
+      var noResultsEl = document.getElementById('no-results');
+      var activePhase = 'all';
+
+      function filterTrials() {
+        var q = searchInput.value.trim().toLowerCase();
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var phaseMatch = activePhase === 'all' || card.dataset.phase === activePhase;
+          var textMatch = !q || card.textContent.toLowerCase().indexOf(q) !== -1 || card.dataset.keywords.indexOf(q) !== -1;
+
+          if (phaseMatch && textMatch) {
+            card.hidden = false;
+            visible += 1;
+          } else {
+            card.hidden = true;
+          }
+        });
+
+        countEl.textContent = 'Showing ' + visible + (visible === 1 ? ' recruiting study' : ' recruiting studies');
+        noResultsEl.hidden = visible > 0;
+      }
+
+      phaseChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activePhase = chip.dataset.phase;
+          phaseChips.forEach(function (c) {
+            var isSelected = c === chip;
+            c.setAttribute('aria-pressed', String(isSelected));
+            c.className = isSelected
+              ? 'phase-chip inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md'
+              : 'phase-chip inline-flex items-center px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md';
+          });
+          filterTrials();
+        });
+      });
+
+      searchInput.addEventListener('input', filterTrials);
+    })();
+  </script>
+</body>
+</html>

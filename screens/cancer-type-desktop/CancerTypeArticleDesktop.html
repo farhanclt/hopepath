@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Breast Cancer Guide — Clearwater Cancer Research</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Desktop Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-6 py-4 md:py-0 md:h-20 flex flex-wrap items-center justify-between gap-4 md:gap-8">
+        <a href="../home-desktop/HomeDesktop.html" class="flex items-center gap-3 text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-secondary-container text-light-on-secondary-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">eco</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-primary whitespace-nowrap" data-design-text-token="title-lg">Clearwater Research</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="../home-desktop/HomeDesktop.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../cancer-type-desktop/CancerTypeArticleDesktop.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1 whitespace-nowrap" data-design-text-token="label-lg">Cancer Types</a>
+          <a href="../research-explainer-desktop/ResearchExplainerDesktop.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap transition-colors duration-state-change" data-design-text-token="label-lg">Research Explainers</a>
+          <a href="../clinical-trial-finder-desktop/ClinicalTrialFinderDesktop.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap transition-colors duration-state-change" data-design-text-token="label-lg">Clinical Trials</a>
+        </nav>
+
+        <a
+          href="../clinical-trial-finder-desktop/ClinicalTrialFinderDesktop.html"
+          data-component-id="button-primary"
+          data-component-type="button"
+          data-component-variant="primary"
+          class="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change whitespace-nowrap"
+        >
+          <span data-design-text-token="label-lg">Find a trial</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Article Header -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-center">
+          <div class="md:col-span-7 flex flex-col gap-4">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="inline-flex items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Cancer Type Guide</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Reviewed for patients, families &amp; students</span>
+            </div>
+            <h1 class="font-display text-display-lg text-light-primary text-balance" data-design-text-token="display-lg">
+              Understanding Breast Cancer
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              A calm, structured overview of breast cancer subtypes, how biomarker testing informs care decisions, and where ongoing research is focused today.
+            </p>
+          </div>
+          <div class="md:col-span-5">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface">
+              <img src="../../images/article_care_guide.jpg" alt="Open notebook and tea cup on a sunlit oak table representing calm preparation for care conversations" class="w-full h-64 object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Article Body + Sticky Table of Contents -->
+      <section class="bg-light-surface">
+        <div class="max-w-6xl mx-auto px-6 py-section grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-start">
+
+          <!-- Left Sidebar TOC -->
+          <aside class="md:col-span-4 md:sticky md:top-28 flex flex-col gap-6">
+            <div class="p-6 rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-4">
+              <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">In this guide</h2>
+              <nav aria-label="Article sections" class="flex flex-col gap-2.5">
+                <a href="#overview" class="font-body text-body-sm text-light-primary font-normal hover:underline" data-design-text-token="body-sm">1. Overview &amp; biology</a>
+                <a href="#subtypes" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">2. Key subtypes &amp; biomarkers</a>
+                <a href="#research" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">3. Active research directions</a>
+                <a href="#questions" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">4. Questions for your care team</a>
+              </nav>
+            </div>
+
+            <div class="p-6 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-3">
+              <span class="inline-flex self-start items-center px-2.5 py-1 rounded-full bg-accent-soft text-on-accent-soft font-label text-label-md" data-design-text-token="label-md">Related studies</span>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Explore open breast cancer trials</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Filter recruiting studies by phase, location, and hormone receptor status.
+              </p>
+              <a href="../clinical-trial-finder-desktop/ClinicalTrialFinderDesktop.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline pt-1" data-design-text-token="label-lg">
+                <span>Search trials</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </aside>
+
+          <!-- Main Article Column -->
+          <article class="md:col-span-8 flex flex-col gap-12">
+            <section id="overview" class="flex flex-col gap-4">
+              <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">1. Overview &amp; biology</h2>
+              <p class="font-body text-body-md text-light-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
+                Breast cancer begins when cells in the breast—most often in the milk ducts or lobules—accumulate genetic changes that cause them to grow and divide more rapidly than normal. Rather than being a single condition, breast cancer is a family of distinct subtypes that behave differently and respond to different therapies.
+              </p>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+                Modern oncology focuses on understanding the specific biology of each person's tumor so that treatment plans can be tailored as thoughtfully and gently as possible.
+              </p>
+            </section>
+
+            <section id="subtypes" class="flex flex-col gap-5">
+              <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">2. Key subtypes &amp; biomarkers</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+                Pathology teams test biopsy tissue for three primary markers to classify the subtype and guide treatment choices:
+              </p>
+              <div class="grid grid-cols-1 gap-4">
+                <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-6 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-2">
+                  <h3 class="font-title text-title-md text-light-primary text-balance" data-design-text-token="title-md">Hormone Receptor-Positive (ER+ / PR+)</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Cells carry receptors for estrogen or progesterone. Endocrine therapies work by blocking these signals or lowering hormone levels.
+                  </p>
+                </div>
+                <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-6 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-2">
+                  <h3 class="font-title text-title-md text-light-secondary" data-design-text-token="title-md">HER2-Positive</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Cells express higher levels of the HER2 growth protein. Targeted antibodies and antibody-drug conjugates are designed specifically to bind this protein.
+                  </p>
+                </div>
+                <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-6 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-2">
+                  <h3 class="font-title text-title-md text-light-tertiary" data-design-text-token="title-md">Triple-Negative</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Cells lack estrogen, progesterone, and excess HER2 receptors. Current research actively explores immunotherapy and targeted DNA-repair approaches for this group.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <section id="research" class="flex flex-col gap-4">
+              <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">3. Active research directions</h2>
+              <p class="font-body text-body-md text-light-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
+                Researchers are studying liquid biopsies (detecting circulating tumor DNA in blood samples), gentler targeted combinations, and personalized vaccine strategies designed to help the immune system recognize residual cells.
+              </p>
+              <div class="p-6 rounded-lg bg-light-secondary-container text-light-on-secondary-container flex items-start gap-4">
+                <span class="material-symbols-outlined text-title-lg mt-0.5" aria-hidden="true">science</span>
+                <div class="flex flex-col gap-1">
+                  <span class="font-title text-title-md" data-design-text-token="title-md">Want to see the underlying cellular science?</span>
+                  <p class="font-body text-body-sm text-balance" data-design-text-token="body-sm">
+                    Read our step-by-step Research Explainer on how targeted antibodies and immune checkpoints work.
+                  </p>
+                  <a href="../research-explainer-desktop/ResearchExplainerDesktop.html" class="font-label text-label-lg underline self-start pt-1" data-design-text-token="label-lg">Open Research Explainer</a>
+                </div>
+              </div>
+            </section>
+
+            <section id="questions" class="flex flex-col gap-4">
+              <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">4. Questions for your care team</h2>
+              <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col divide-y divide-light-outline-variant rounded-md border border-light-outline-variant bg-light-surface">
+                <details class="group" open>
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-title text-title-md text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <span data-design-text-token="title-md">Which biomarker tests were run on my biopsy?</span>
+                    <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+                  </summary>
+                  <div class="px-5 pb-5 pt-1">
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                      Ask for a copy of your pathology report and whether hormone receptor, HER2, or genomic tests were included.
+                    </p>
+                  </div>
+                </details>
+                <details class="group">
+                  <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-title text-title-md text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+                    <span data-design-text-token="title-md">Are there clinical trials suited to my subtype?</span>
+                    <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+                  </summary>
+                  <div class="px-5 pb-5 pt-1">
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                      Clinical trials are available across all stages of care—not only as a last resort. Your oncologist can help review eligibility.
+                    </p>
+                  </div>
+                </details>
+              </div>
+            </section>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Desktop Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-2.5">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-light-secondary-container text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+            </span>
+            <span class="font-headline text-title-lg text-light-primary" data-design-text-token="title-lg">Clearwater Research</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant max-w-sm text-pretty" data-design-text-token="body-sm">
+            Calm, evidence-based cancer research education for patients, families, and students. Information here supports—and never replaces—conversations with your care team.
+          </p>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-2.5">
+          <h4 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Explore</h4>
+          <a href="../home-desktop/HomeDesktop.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Home</a>
+          <a href="../cancer-type-desktop/CancerTypeArticleDesktop.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Cancer Type Guides</a>
+          <a href="../research-explainer-desktop/ResearchExplainerDesktop.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Research Explainers</a>
+          <a href="../clinical-trial-finder-desktop/ClinicalTrialFinderDesktop.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Clinical Trial Finder</a>
+        </div>
+
+        <div class="col-span-4 flex flex-col gap-2.5">
+          <h4 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Editorial Standards</h4>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Written in plain language and reviewed for scientific clarity. No speculative projections or unverified statistics.
+          </p>
+        </div>
+      </div>
+      <div class="border-t border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between text-light-on-surface-variant">
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Clearwater Cancer Research Initiative</span>
+          <span class="font-body text-body-sm" data-design-text-token="body-sm">Educational Resource</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

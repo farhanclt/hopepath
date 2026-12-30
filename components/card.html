@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card — Clearwater Cancer Research</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body p-8 max-w-5xl mx-auto">
+
+  <header class="mb-12">
+    <h1 class="font-headline text-headline-lg text-light-primary mb-2">Card</h1>
+    <p class="text-body-md text-light-on-surface-variant">
+      Modular containers for cancer type guides, research explainers, and clinical trial listings using tonal surfaces and crisp low-contrast borders.
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2">elevated</h2>
+    <p class="text-body-sm text-light-on-surface-variant mb-6">
+      Default display card with subtle border and generous padding for editorial summaries or science concepts.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="elevated"
+        class="flex flex-col gap-4 p-6 rounded-lg bg-light-surface border border-light-outline-variant"
+      >
+        <header class="flex flex-col gap-1">
+          <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Research Explainer</span>
+          <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">How targeted therapy works</h3>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Targeted therapies focus on specific molecular changes inside cells, helping spare healthy tissue while addressing tumor growth.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2">action</h2>
+    <p class="text-body-sm text-light-on-surface-variant mb-6">
+      Card with a dedicated footer action row, ideal for clinical trial results and downloadable patient guides.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="flex flex-col justify-between gap-6 p-6 rounded-lg bg-light-surface border border-light-outline-variant"
+      >
+        <div class="flex flex-col gap-3">
+          <header class="flex flex-col gap-1">
+            <span class="inline-flex self-start items-center px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Recruiting</span>
+            <h3 class="font-title text-title-lg text-light-on-surface mt-1" data-design-text-token="title-lg">Phase II Immunotherapy Study for Early-Stage Lung Cancer</h3>
+          </header>
+          <div>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Evaluating a combination approach designed to support immune recognition before surgery.
+            </p>
+          </div>
+        </div>
+        <footer class="flex items-center justify-between pt-4 border-t border-light-outline-variant">
+          <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">NCT05841290</span>
+          <button type="button" class="inline-flex items-center justify-center px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">View trial details</span>
+          </button>
+        </footer>
+      </article>
+    </div>
+  </section>
+
+  <section class="mb-12">
+    <h2 class="font-headline text-headline-md text-light-on-surface mb-2">interactive</h2>
+    <p class="text-body-sm text-light-on-surface-variant mb-6">
+      Whole-card navigation target for topic hubs and cancer type directories.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: card-interactive -->
+      <a
+        href="#cancer-type"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="group flex flex-col gap-3 p-6 rounded-lg bg-light-surface-container-low border border-light-outline-variant hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change"
+      >
+        <header class="flex items-center justify-between gap-4">
+          <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Breast Cancer Guide</h3>
+          <span class="material-symbols-outlined text-light-primary" aria-hidden="true">arrow_forward</span>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Understand subtypes, screening milestones, and questions to bring to your care team.
+          </p>
+        </div>
+      </a>
+
+      <!-- COMPONENT: card-interactive-2 -->
+      <div
+        role="button"
+        tabindex="0"
+        data-component-id="card-interactive-2"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="flex flex-col gap-3 p-6 rounded-lg bg-light-surface border border-light-outline-variant hover:border-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change cursor-pointer"
+      >
+        <header class="flex items-center justify-between gap-4">
+          <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">For Students &amp; Educators</h3>
+          <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">school</span>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Clear visual explainers on cell biology, biomarkers, and how clinical trials are designed.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

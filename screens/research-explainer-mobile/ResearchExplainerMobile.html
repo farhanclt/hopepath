@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Explainer — Clearwater Cancer Research</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Mobile Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="px-5 h-16 flex items-center justify-between gap-4">
+        <a href="../home-mobile/HomeMobile.html" class="flex items-center gap-2.5 text-light-primary">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-light-secondary-container text-light-on-secondary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+          </span>
+          <span class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Clearwater Research</span>
+        </a>
+
+        <button
+          id="mobile-menu-toggle"
+          data-component-id="button-icon"
+          data-component-type="button"
+          data-component-variant="icon"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Open navigation menu"
+          class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change"
+        >
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Mobile navigation" hidden class="px-5 pb-5 pt-2 border-t border-light-outline-variant bg-light-surface flex flex-col gap-2">
+        <a href="../home-mobile/HomeMobile.html" class="px-3 py-2.5 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg" data-design-text-token="label-lg">Home</a>
+        <a href="../cancer-type-mobile/CancerTypeArticleMobile.html" class="px-3 py-2.5 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg" data-design-text-token="label-lg">Cancer Types</a>
+        <a href="../research-explainer-mobile/ResearchExplainerMobile.html" aria-current="page" class="px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-lg" data-design-text-token="label-lg">Research Explainers</a>
+        <a href="../clinical-trial-finder-mobile/ClinicalTrialFinderMobile.html" class="px-3 py-2.5 rounded text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg" data-design-text-token="label-lg">Clinical Trials</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Explainer Hero -->
+      <section class="bg-light-surface border-b border-light-outline-variant px-5 py-8 flex flex-col gap-5">
+        <span class="inline-flex self-start items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Research Explainer</span>
+
+        <div class="inline-flex self-start items-center gap-1 p-1 rounded-full bg-light-surface-container border border-light-outline-variant" role="tablist" aria-label="Reading depth">
+          <button type="button" id="tab-plain" role="tab" aria-selected="true" class="px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">
+            <span data-design-text-token="label-md">Patients &amp; Families</span>
+          </button>
+          <button type="button" id="tab-student" role="tab" aria-selected="false" class="px-3.5 py-1.5 rounded-full text-light-on-surface-variant font-label text-label-md">
+            <span data-design-text-token="label-md">Students</span>
+          </button>
+        </div>
+
+        <h1 class="font-display text-display-lg-mobile text-light-primary text-balance" data-design-text-token="display-lg-mobile">
+          How immunotherapy teaches T-cells to recognize cancer
+        </h1>
+        <p id="explainer-intro-plain" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Our immune system naturally patrols for abnormal cells. Immunotherapy helps remove the "brakes" that some tumors use to stay hidden.
+        </p>
+        <p id="explainer-intro-student" hidden class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Immune checkpoint inhibitors block inhibitory receptor-ligand pairs (PD-1/PD-L1, CTLA-4) on T-lymphocytes, restoring cytotoxic activation.
+        </p>
+
+        <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+          <img src="../../images/explainer_immunotherapy.jpg" alt="Clean scientific diagram of immune cells and cellular pathways" class="w-full h-48 object-cover">
+        </div>
+      </section>
+
+      <!-- Mechanism Steps -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant px-5 py-section-sm flex flex-col gap-5">
+        <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Three steps in the immune response</h2>
+
+        <div class="flex flex-col gap-4">
+          <article class="p-5 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-2.5">
+            <span class="inline-flex self-start items-center px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">Step 1 • Recognition</span>
+            <h3 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Spotting surface markers</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Immune cells scan proteins on cell surfaces to distinguish tumor cells from healthy neighbors.
+            </p>
+          </article>
+
+          <article class="p-5 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-2.5">
+            <span class="inline-flex self-start items-center px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Step 2 • Releasing the brake</span>
+            <h3 class="font-headline text-headline-sm text-light-secondary" data-design-text-token="headline-sm">Blocking checkpoint signals</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Checkpoint inhibitors gently block tumor "stop" signals so nearby T-cells stay active.
+            </p>
+          </article>
+
+          <article class="p-5 rounded-lg bg-light-surface border border-light-outline-variant flex flex-col gap-2.5">
+            <span class="inline-flex self-start items-center px-2.5 py-1 rounded-full bg-accent-soft text-on-accent-soft font-label text-label-md" data-design-text-token="label-md">Step 3 • Long-term memory</span>
+            <h3 class="font-headline text-headline-sm text-light-tertiary" data-design-text-token="headline-sm">Building immune memory</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Activated memory T-cells continue monitoring for the same markers over time.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Key Terms Glossary -->
+      <section class="bg-light-surface px-5 py-section-sm flex flex-col gap-4">
+        <h2 class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">Key terms in plain language</h2>
+        <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col divide-y divide-light-outline-variant rounded-md border border-light-outline-variant bg-light-surface">
+          <details class="group" open>
+            <summary class="flex items-center justify-between gap-3 px-4 py-3.5 cursor-pointer list-none font-title text-title-md text-light-on-surface">
+              <span data-design-text-token="title-md">T-cell (T-lymphocyte)</span>
+              <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-4 pb-4 pt-1">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                A type of white blood cell that coordinates immune responses and clears abnormal cells.
+              </p>
+            </div>
+          </details>
+          <details class="group">
+            <summary class="flex items-center justify-between gap-3 px-4 py-3.5 cursor-pointer list-none font-title text-title-md text-light-on-surface">
+              <span data-design-text-token="title-md">Checkpoint inhibitor</span>
+              <span class="material-symbols-outlined text-light-primary transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="px-4 pb-4 pt-1">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                A targeted antibody medicine that prevents tumor proteins from switching off nearby immune cells.
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Mobile Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant px-5 py-8 flex flex-col gap-4">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-light-secondary-container text-light-on-secondary-container">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">eco</span>
+        </span>
+        <span class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Clearwater Research</span>
+      </div>
+      <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+        Calm, evidence-based cancer research education. Information here supports—and never replaces—conversations with your care team.
+      </p>
+      <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between text-light-on-surface-variant">
+        <span class="font-body text-body-sm" data-design-text-token="body-sm">Educational Resource</span>
+        <span class="font-body text-body-sm" data-design-text-token="body-sm">No unverified stats</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      btn.addEventListener('click', function () {
+        var open = drawer.hidden;
+        drawer.hidden = !open;
+        btn.setAttribute('aria-expanded', String(open));
+      });
+
+      var tabPlain = document.getElementById('tab-plain');
+      var tabStudent = document.getElementById('tab-student');
+      var introPlain = document.getElementById('explainer-intro-plain');
+      var introStudent = document.getElementById('explainer-intro-student');
+
+      function setMode(mode) {
+        var isPlain = mode === 'plain';
+        tabPlain.setAttribute('aria-selected', String(isPlain));
+        tabStudent.setAttribute('aria-selected', String(!isPlain));
+        if (isPlain) {
+          tabPlain.className = 'px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md';
+          tabStudent.className = 'px-3.5 py-1.5 rounded-full text-light-on-surface-variant font-label text-label-md';
+          introPlain.hidden = false;
+          introStudent.hidden = true;
+        } else {
+          tabStudent.className = 'px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md';
+          tabPlain.className = 'px-3.5 py-1.5 rounded-full text-light-on-surface-variant font-label text-label-md';
+          introPlain.hidden = true;
+          introStudent.hidden = false;
+        }
+      }
+
+      tabPlain.addEventListener('click', function () { setMode('plain'); });
+      tabStudent.addEventListener('click', function () { setMode('student'); });
+    })();
+  </script>
+</body>
+</html>
